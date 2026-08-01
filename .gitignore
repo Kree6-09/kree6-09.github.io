@@ -1,6 +1,4 @@
 node_modules/
 dist/
-android/.gradle/
-android/app/build/
 .env
 *.jks
