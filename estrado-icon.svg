@@ -1,0 +1,62 @@
+<svg width="1024" height="1024" viewBox="0 0 680 680" xmlns="http://www.w3.org/2000/svg">
+  <title>Estrado — App Icon</title>
+
+  <defs>
+    <clipPath id="rounded">
+      <rect x="40" y="40" width="600" height="600" rx="120"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fondo -->
+  <rect x="40" y="40" width="600" height="600" rx="120" fill="#2a2520"/>
+
+  <g clip-path="url(#rounded)">
+
+    <!-- Textura diagonal -->
+    <line x1="40" y1="640" x2="640" y2="40" stroke="#3a342c" stroke-width="60" opacity="0.4"/>
+    <line x1="-60" y1="640" x2="540" y2="40" stroke="#3a342c" stroke-width="60" opacity="0.25"/>
+    <line x1="140" y1="640" x2="740" y2="40" stroke="#3a342c" stroke-width="60" opacity="0.25"/>
+
+    <!-- Base del estrado -->
+    <rect x="100" y="530" width="480" height="52" rx="6" fill="#f4f1ea"/>
+    <rect x="100" y="524" width="480" height="10" rx="3" fill="#8a3324"/>
+
+    <!-- Cuerpo del podio -->
+    <path d="M230 524 L450 524 L490 310 L190 310 Z" fill="#f4f1ea"/>
+    <rect x="316" y="310" width="48" height="214" fill="#8a3324" opacity="0.15"/>
+
+    <!-- Superficie del atril -->
+    <rect x="150" y="290" width="380" height="26" rx="5" fill="#f4f1ea"/>
+    <rect x="150" y="290" width="380" height="7" rx="3" fill="#8a3324"/>
+
+    <!-- E fantasma -->
+    <text
+      x="340" y="440"
+      text-anchor="middle"
+      dominant-baseline="middle"
+      font-family="Georgia, serif"
+      font-size="110"
+      font-weight="700"
+      fill="#2a2520"
+      opacity="0.18"
+    >E</text>
+
+    <!-- Micrófono -->
+    <ellipse cx="340" cy="235" rx="26" ry="34" fill="#f4f1ea"/>
+    <line x1="314" y1="226" x2="366" y2="226" stroke="#2a2520" stroke-width="1.5" opacity="0.35"/>
+    <line x1="314" y1="236" x2="366" y2="236" stroke="#2a2520" stroke-width="1.5" opacity="0.35"/>
+    <line x1="314" y1="246" x2="366" y2="246" stroke="#2a2520" stroke-width="1.5" opacity="0.35"/>
+    <ellipse cx="340" cy="235" rx="26" ry="34" fill="none" stroke="#f4f1ea" stroke-width="3"/>
+    <path d="M310 248 Q310 282 340 282 Q370 282 370 248" fill="none" stroke="#f4f1ea" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="340" y1="282" x2="340" y2="298" stroke="#f4f1ea" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="322" y1="298" x2="358" y2="298" stroke="#f4f1ea" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Detalle de marca -->
+    <circle cx="530" cy="110" r="18" fill="#8a3324" opacity="0.7"/>
+    <circle cx="560" cy="90" r="10" fill="#8a3324" opacity="0.4"/>
+
+  </g>
+
+  <!-- Borde -->
+  <rect x="40" y="40" width="600" height="600" rx="120" fill="none" stroke="#5a4e44" stroke-width="2"/>
+</svg>
